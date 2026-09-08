@@ -21,8 +21,6 @@
   <a href="#contributing">Contributing</a>
 </p>
 
-**Documentation: [williamvdg.me/mkdocs](https://williamvdg.me/mkdocs/)**
-
 ## What This Is
 
 Every repository gets a `docs/` folder following the same structured Markdown
