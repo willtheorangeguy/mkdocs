@@ -151,6 +151,8 @@ def build(config: dict) -> int:
     return len(config["nav"])
 ```
 
+<!-- markdownlint-disable MD046 -->
+
 Tabbed blocks, for per-platform instructions:
 
 === "Windows"
@@ -164,6 +166,8 @@ Tabbed blocks, for per-platform instructions:
     ```bash
     python3 -m pip install example
     ```
+
+<!-- markdownlint-enable MD046 -->
 
 ## Diagrams
 

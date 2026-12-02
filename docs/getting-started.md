@@ -1,5 +1,8 @@
 # Getting started
 
+<!-- Material tabs use indentation that markdownlint treats as code. -->
+<!-- markdownlint-disable MD046 -->
+
 By the end of this page one repository has a documentation site building
 locally. Publishing it is [Rollout](rollout.md) step 6.
 
